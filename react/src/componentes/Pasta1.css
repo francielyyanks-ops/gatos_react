@@ -1,0 +1,39 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centraliza na vertical */
+  align-items: center;     /* centraliza na horizontal */
+  height: 100vh;           /* ocupa a tela inteira */
+  background-color: #4a344151;  /* fundo branco simples */
+  font-family: sans-serif;
+   
+}
+
+.titulo {
+  margin-bottom: 20px;
+}
+
+.imagem-gato {
+  max-width: 90%; /* garante que não estoure a tela */
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.botao {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background-color: #0069d9;
+}
+
+.erro {
+  color: red;
+  margin-bottom: 10px;
+}
+
